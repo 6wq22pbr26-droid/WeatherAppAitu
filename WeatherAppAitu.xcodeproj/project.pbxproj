@@ -6,8 +6,37 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		587D2F572F2697FE00EB3AD4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2F562F2697FC00EB3AD4 /* ContentView.swift */; };
+		587D2F592F26981500EB3AD4 /* WeatherScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2F582F26981500EB3AD4 /* WeatherScreen.swift */; };
+		587D2F5B2F26982700EB3AD4 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2F5A2F26982600EB3AD4 /* SettingsView.swift */; };
+		587D2F5C2F269E6400EB3AD4 /* WeatherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2F542F2697D300EB3AD4 /* WeatherViewModel.swift */; };
+		587D2F5D2F269E6A00EB3AD4 /* WeatherCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2F522F26979100EB3AD4 /* WeatherCache.swift */; };
+		587D2F5E2F269E7300EB3AD4 /* WeatherRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2F532F2697B200EB3AD4 /* WeatherRepository.swift */; };
+		587D2F5F2F269E7900EB3AD4 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2F512F26977E00EB3AD4 /* APIClient.swift */; };
+		587D2F602F269E8100EB3AD4 /* WeatherCodeMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2F502F26976C00EB3AD4 /* WeatherCodeMapper.swift */; };
+		587D2F612F269E8600EB3AD4 /* OpenMeteoDTOs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2F4F2F26975500EB3AD4 /* OpenMeteoDTOs.swift */; };
+		587D2F632F269E9100EB3AD4 /* WeatherViewData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2F4C2F26972300EB3AD4 /* WeatherViewData.swift */; };
+		587D2F642F269E9900EB3AD4 /* CitySuggestion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2F4B2F26970F00EB3AD4 /* CitySuggestion.swift */; };
+		587D2F652F269E9E00EB3AD4 /* Units.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2F4A2F2696E900EB3AD4 /* Units.swift */; };
+		587D2F672F281BB800EB3AD4 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 587D2F662F281BB800EB3AD4 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		587D2F322F2695F100EB3AD4 /* WeatherAppAitu.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeatherAppAitu.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		587D2F4A2F2696E900EB3AD4 /* Units.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Units.swift; sourceTree = "<group>"; };
+		587D2F4B2F26970F00EB3AD4 /* CitySuggestion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitySuggestion.swift; sourceTree = "<group>"; };
+		587D2F4C2F26972300EB3AD4 /* WeatherViewData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherViewData.swift; sourceTree = "<group>"; };
+		587D2F4F2F26975500EB3AD4 /* OpenMeteoDTOs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenMeteoDTOs.swift; sourceTree = "<group>"; };
+		587D2F502F26976C00EB3AD4 /* WeatherCodeMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherCodeMapper.swift; sourceTree = "<group>"; };
+		587D2F512F26977E00EB3AD4 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		587D2F522F26979100EB3AD4 /* WeatherCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherCache.swift; sourceTree = "<group>"; };
+		587D2F532F2697B200EB3AD4 /* WeatherRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherRepository.swift; sourceTree = "<group>"; };
+		587D2F542F2697D300EB3AD4 /* WeatherViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherViewModel.swift; sourceTree = "<group>"; };
+		587D2F562F2697FC00EB3AD4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		587D2F582F26981500EB3AD4 /* WeatherScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherScreen.swift; sourceTree = "<group>"; };
+		587D2F5A2F26982600EB3AD4 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		587D2F662F281BB800EB3AD4 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +61,13 @@
 		587D2F292F2695F100EB3AD4 = {
 			isa = PBXGroup;
 			children = (
+				587D2F662F281BB800EB3AD4 /* README.md */,
+				587D2F552F2697F100EB3AD4 /* Views */,
+				587D2F492F2696C500EB3AD4 /* Cache */,
+				587D2F482F2696B400EB3AD4 /* ViewModels */,
+				587D2F442F2696A300EB3AD4 /* Repository */,
+				587D2F432F26969B00EB3AD4 /* Networking */,
+				587D2F422F26968600EB3AD4 /* Models */,
 				587D2F342F2695F100EB3AD4 /* WeatherAppAitu */,
 				587D2F332F2695F100EB3AD4 /* Products */,
 			);
@@ -43,6 +79,60 @@
 				587D2F322F2695F100EB3AD4 /* WeatherAppAitu.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		587D2F422F26968600EB3AD4 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				587D2F4C2F26972300EB3AD4 /* WeatherViewData.swift */,
+				587D2F4B2F26970F00EB3AD4 /* CitySuggestion.swift */,
+				587D2F4A2F2696E900EB3AD4 /* Units.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		587D2F432F26969B00EB3AD4 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				587D2F512F26977E00EB3AD4 /* APIClient.swift */,
+				587D2F502F26976C00EB3AD4 /* WeatherCodeMapper.swift */,
+				587D2F4F2F26975500EB3AD4 /* OpenMeteoDTOs.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		587D2F442F2696A300EB3AD4 /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				587D2F532F2697B200EB3AD4 /* WeatherRepository.swift */,
+			);
+			path = Repository;
+			sourceTree = "<group>";
+		};
+		587D2F482F2696B400EB3AD4 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				587D2F542F2697D300EB3AD4 /* WeatherViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		587D2F492F2696C500EB3AD4 /* Cache */ = {
+			isa = PBXGroup;
+			children = (
+				587D2F522F26979100EB3AD4 /* WeatherCache.swift */,
+			);
+			path = Cache;
+			sourceTree = "<group>";
+		};
+		587D2F552F2697F100EB3AD4 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				587D2F5A2F26982600EB3AD4 /* SettingsView.swift */,
+				587D2F582F26981500EB3AD4 /* WeatherScreen.swift */,
+				587D2F562F2697FC00EB3AD4 /* ContentView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -109,6 +199,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				587D2F672F281BB800EB3AD4 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +210,18 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				587D2F5E2F269E7300EB3AD4 /* WeatherRepository.swift in Sources */,
+				587D2F632F269E9100EB3AD4 /* WeatherViewData.swift in Sources */,
+				587D2F5C2F269E6400EB3AD4 /* WeatherViewModel.swift in Sources */,
+				587D2F652F269E9E00EB3AD4 /* Units.swift in Sources */,
+				587D2F5D2F269E6A00EB3AD4 /* WeatherCache.swift in Sources */,
+				587D2F5F2F269E7900EB3AD4 /* APIClient.swift in Sources */,
+				587D2F5B2F26982700EB3AD4 /* SettingsView.swift in Sources */,
+				587D2F642F269E9900EB3AD4 /* CitySuggestion.swift in Sources */,
+				587D2F592F26981500EB3AD4 /* WeatherScreen.swift in Sources */,
+				587D2F602F269E8100EB3AD4 /* WeatherCodeMapper.swift in Sources */,
+				587D2F612F269E8600EB3AD4 /* OpenMeteoDTOs.swift in Sources */,
+				587D2F572F2697FE00EB3AD4 /* ContentView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
