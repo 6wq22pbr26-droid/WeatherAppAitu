@@ -1,47 +1,60 @@
 import SwiftUI
-import UIKit
 
 struct ContentView: View {
-    @StateObject private var vm = WeatherViewModel()
+
+    @StateObject private var weatherVM = WeatherViewModel()
+    @StateObject private var session = SessionManager()
+    @StateObject private var favoritesVM = FavoritesViewModel()
+
     @State private var showSettings = false
+    @State private var showFavorites = false
+    @State private var favoriteNote = ""
 
     var body: some View {
         NavigationView {
             VStack(spacing: 12) {
 
-                // Search bar
+                // Auth status (small and simple)
+                if let uid = session.uid {
+                    Text("Signed in (Anonymous). UID: \(uid)")
+                        .font(.caption2)
+                        .foregroundColor(.secondary)
+                        .padding(.horizontal)
+                } else if let msg = session.errorMessage {
+                    Text(msg)
+                        .font(.caption2)
+                        .foregroundColor(.red)
+                        .padding(.horizontal)
+                }
+
+                // Search UI
                 HStack(spacing: 8) {
-                    TextField("Search city...", text: $vm.query)
+                    TextField("Search city...", text: $weatherVM.query)
                         .textFieldStyle(RoundedBorderTextFieldStyle())
                         .autocapitalization(.words)
 
                     Button("Search") {
-                        // Hide keyboard (helps with tapping list)
-                        UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder),
-                                                        to: nil, from: nil, for: nil)
-                        Task { await vm.search() }
+                        Task { await weatherVM.search() }
                     }
                 }
                 .padding(.horizontal)
 
-                // Loading
-                if vm.isLoading {
+                if weatherVM.isLoading {
                     ProgressView("Loading...")
                         .padding(.top, 8)
                 }
 
-                // Error message
-                if let msg = vm.errorMessage {
+                if let msg = weatherVM.errorMessage {
                     Text(msg)
                         .font(.footnote)
                         .foregroundColor(.red)
                         .padding(.horizontal)
                 }
 
-                // Suggestions or Weather result
-                if !vm.suggestions.isEmpty {
+                // Suggestions list
+                if !weatherVM.suggestions.isEmpty {
                     List {
-                        ForEach(vm.suggestions) { city in
+                        ForEach(weatherVM.suggestions) { city in
                             VStack(alignment: .leading) {
                                 Text(city.name).font(.headline)
                                 if !city.subtitle.isEmpty {
@@ -50,21 +63,41 @@ struct ContentView: View {
                                         .foregroundColor(.secondary)
                                 }
                             }
-                            .contentShape(Rectangle()) // whole row tappable
+                            .contentShape(Rectangle())
                             .onTapGesture {
-                                // Hide keyboard before opening weather
-                                UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder),
-                                                                to: nil, from: nil, for: nil)
-                                Task { await vm.selectCity(city) }
+                                Task { await weatherVM.selectCity(city) }
                             }
                         }
                     }
                     .listStyle(.plain)
-
                 } else {
-                    if let weather = vm.weather {
-                        WeatherScreen(weather: weather, units: vm.units)
+
+                    // Weather UI
+                    if let weather = weatherVM.weather {
+                        if let selectedCity = weatherVM.selectedCity, let uid = session.uid {
+
+                            // Add to favorites area
+                            VStack(alignment: .leading, spacing: 8) {
+                                Text("Add note (optional)")
+                                    .font(.caption)
+                                    .foregroundColor(.secondary)
+
+                                TextField("Example: bring jacket in winter", text: $favoriteNote)
+                                    .textFieldStyle(RoundedBorderTextFieldStyle())
+
+                                Button("Add to Favorites") {
+                                    Task {
+                                        await favoritesVM.add(city: selectedCity, note: favoriteNote, uid: uid)
+                                        favoriteNote = ""
+                                    }
+                                }
+                            }
                             .padding(.horizontal)
+                        }
+
+                        WeatherScreen(weather: weather, units: weatherVM.units)
+                            .padding(.horizontal)
+
                     } else {
                         Spacer()
                         Text("Search for a city to see weather.")
@@ -75,17 +108,37 @@ struct ContentView: View {
             }
             .navigationTitle("Weather")
             .toolbar {
-                Button {
-                    showSettings = true
-                } label: {
-                    Image(systemName: "gear")
+                ToolbarItemGroup(placement: .navigationBarTrailing) {
+
+                    Button {
+                        showFavorites = true
+                    } label: {
+                        Image(systemName: "heart")
+                    }
+
+                    Button {
+                        showSettings = true
+                    } label: {
+                        Image(systemName: "gear")
+                    }
                 }
             }
             .sheet(isPresented: $showSettings) {
-                SettingsView(units: vm.units) { newUnits in
-                    vm.updateUnits(newUnits)
+                SettingsView(units: weatherVM.units) { newUnits in
+                    weatherVM.updateUnits(newUnits)
                 }
             }
+            .sheet(isPresented: $showFavorites) {
+                if let uid = session.uid {
+                    FavoritesView(vm: favoritesVM, uid: uid)
+                } else {
+                    Text("Signing in...")
+                        .padding()
+                }
+            }
+        }
+        .task {
+            await session.ensureAnonymousSignIn()
         }
     }
 }

@@ -20,6 +20,15 @@
 		587D2F642F269E9900EB3AD4 /* CitySuggestion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2F4B2F26970F00EB3AD4 /* CitySuggestion.swift */; };
 		587D2F652F269E9E00EB3AD4 /* Units.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2F4A2F2696E900EB3AD4 /* Units.swift */; };
 		587D2F672F281BB800EB3AD4 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 587D2F662F281BB800EB3AD4 /* README.md */; };
+		587D2FAA2F2F471A00EB3AD4 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 587D2FA92F2F471A00EB3AD4 /* GoogleService-Info.plist */; };
+		587D2FAD2F2F4A9A00EB3AD4 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 587D2FAC2F2F4A9A00EB3AD4 /* FirebaseAuth */; };
+		587D2FAF2F2F4A9A00EB3AD4 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 587D2FAE2F2F4A9A00EB3AD4 /* FirebaseDatabase */; };
+		587D2FB22F3094C700EB3AD4 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 587D2FB12F3094C700EB3AD4 /* FirebaseCore */; };
+		587D2FB42F30984D00EB3AD4 /* FavoriteCity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2FB32F30984B00EB3AD4 /* FavoriteCity.swift */; };
+		587D2FB62F30986800EB3AD4 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2FB52F30986600EB3AD4 /* SessionManager.swift */; };
+		587D2FB82F30987E00EB3AD4 /* FavoritesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2FB72F30987C00EB3AD4 /* FavoritesRepository.swift */; };
+		587D2FBA2F30989A00EB3AD4 /* FavoritesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2FB92F30989900EB3AD4 /* FavoritesViewModel.swift */; };
+		587D2FBC2F3098C000EB3AD4 /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587D2FBB2F3098AD00EB3AD4 /* FavoritesView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -37,6 +46,12 @@
 		587D2F582F26981500EB3AD4 /* WeatherScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherScreen.swift; sourceTree = "<group>"; };
 		587D2F5A2F26982600EB3AD4 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		587D2F662F281BB800EB3AD4 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		587D2FA92F2F471A00EB3AD4 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		587D2FB32F30984B00EB3AD4 /* FavoriteCity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteCity.swift; sourceTree = "<group>"; };
+		587D2FB52F30986600EB3AD4 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
+		587D2FB72F30987C00EB3AD4 /* FavoritesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesRepository.swift; sourceTree = "<group>"; };
+		587D2FB92F30989900EB3AD4 /* FavoritesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesViewModel.swift; sourceTree = "<group>"; };
+		587D2FBB2F3098AD00EB3AD4 /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -52,6 +67,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				587D2FAF2F2F4A9A00EB3AD4 /* FirebaseDatabase in Frameworks */,
+				587D2FB22F3094C700EB3AD4 /* FirebaseCore in Frameworks */,
+				587D2FAD2F2F4A9A00EB3AD4 /* FirebaseAuth in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -61,6 +79,7 @@
 		587D2F292F2695F100EB3AD4 = {
 			isa = PBXGroup;
 			children = (
+				587D2FA92F2F471A00EB3AD4 /* GoogleService-Info.plist */,
 				587D2F662F281BB800EB3AD4 /* README.md */,
 				587D2F552F2697F100EB3AD4 /* Views */,
 				587D2F492F2696C500EB3AD4 /* Cache */,
@@ -69,6 +88,7 @@
 				587D2F432F26969B00EB3AD4 /* Networking */,
 				587D2F422F26968600EB3AD4 /* Models */,
 				587D2F342F2695F100EB3AD4 /* WeatherAppAitu */,
+				587D2FB02F3094C700EB3AD4 /* Frameworks */,
 				587D2F332F2695F100EB3AD4 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -84,6 +104,7 @@
 		587D2F422F26968600EB3AD4 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				587D2FB32F30984B00EB3AD4 /* FavoriteCity.swift */,
 				587D2F4C2F26972300EB3AD4 /* WeatherViewData.swift */,
 				587D2F4B2F26970F00EB3AD4 /* CitySuggestion.swift */,
 				587D2F4A2F2696E900EB3AD4 /* Units.swift */,
@@ -104,6 +125,7 @@
 		587D2F442F2696A300EB3AD4 /* Repository */ = {
 			isa = PBXGroup;
 			children = (
+				587D2FB72F30987C00EB3AD4 /* FavoritesRepository.swift */,
 				587D2F532F2697B200EB3AD4 /* WeatherRepository.swift */,
 			);
 			path = Repository;
@@ -112,6 +134,8 @@
 		587D2F482F2696B400EB3AD4 /* ViewModels */ = {
 			isa = PBXGroup;
 			children = (
+				587D2FB92F30989900EB3AD4 /* FavoritesViewModel.swift */,
+				587D2FB52F30986600EB3AD4 /* SessionManager.swift */,
 				587D2F542F2697D300EB3AD4 /* WeatherViewModel.swift */,
 			);
 			path = ViewModels;
@@ -128,11 +152,19 @@
 		587D2F552F2697F100EB3AD4 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				587D2FBB2F3098AD00EB3AD4 /* FavoritesView.swift */,
 				587D2F5A2F26982600EB3AD4 /* SettingsView.swift */,
 				587D2F582F26981500EB3AD4 /* WeatherScreen.swift */,
 				587D2F562F2697FC00EB3AD4 /* ContentView.swift */,
 			);
 			path = Views;
+			sourceTree = "<group>";
+		};
+		587D2FB02F3094C700EB3AD4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -155,6 +187,9 @@
 			);
 			name = WeatherAppAitu;
 			packageProductDependencies = (
+				587D2FAC2F2F4A9A00EB3AD4 /* FirebaseAuth */,
+				587D2FAE2F2F4A9A00EB3AD4 /* FirebaseDatabase */,
+				587D2FB12F3094C700EB3AD4 /* FirebaseCore */,
 			);
 			productName = WeatherAppAitu;
 			productReference = 587D2F322F2695F100EB3AD4 /* WeatherAppAitu.app */;
@@ -184,6 +219,9 @@
 			);
 			mainGroup = 587D2F292F2695F100EB3AD4;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				587D2FAB2F2F4A9A00EB3AD4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 587D2F332F2695F100EB3AD4 /* Products */;
 			projectDirPath = "";
@@ -199,6 +237,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				587D2FAA2F2F471A00EB3AD4 /* GoogleService-Info.plist in Resources */,
 				587D2F672F281BB800EB3AD4 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -212,10 +251,15 @@
 			files = (
 				587D2F5E2F269E7300EB3AD4 /* WeatherRepository.swift in Sources */,
 				587D2F632F269E9100EB3AD4 /* WeatherViewData.swift in Sources */,
+				587D2FB42F30984D00EB3AD4 /* FavoriteCity.swift in Sources */,
 				587D2F5C2F269E6400EB3AD4 /* WeatherViewModel.swift in Sources */,
 				587D2F652F269E9E00EB3AD4 /* Units.swift in Sources */,
 				587D2F5D2F269E6A00EB3AD4 /* WeatherCache.swift in Sources */,
 				587D2F5F2F269E7900EB3AD4 /* APIClient.swift in Sources */,
+				587D2FBA2F30989A00EB3AD4 /* FavoritesViewModel.swift in Sources */,
+				587D2FBC2F3098C000EB3AD4 /* FavoritesView.swift in Sources */,
+				587D2FB82F30987E00EB3AD4 /* FavoritesRepository.swift in Sources */,
+				587D2FB62F30986800EB3AD4 /* SessionManager.swift in Sources */,
 				587D2F5B2F26982700EB3AD4 /* SettingsView.swift in Sources */,
 				587D2F642F269E9900EB3AD4 /* CitySuggestion.swift in Sources */,
 				587D2F592F26981500EB3AD4 /* WeatherScreen.swift in Sources */,
@@ -431,6 +475,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		587D2FAB2F2F4A9A00EB3AD4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		587D2FAC2F2F4A9A00EB3AD4 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 587D2FAB2F2F4A9A00EB3AD4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		587D2FAE2F2F4A9A00EB3AD4 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 587D2FAB2F2F4A9A00EB3AD4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		587D2FB12F3094C700EB3AD4 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 587D2FAB2F2F4A9A00EB3AD4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 587D2F2A2F2695F100EB3AD4 /* Project object */;
 }

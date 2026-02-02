@@ -9,6 +9,7 @@ final class WeatherViewModel: ObservableObject {
     @Published var isLoading: Bool = false
     @Published var errorMessage: String?
     @Published var units: Units
+    @Published var selectedCity: CitySuggestion?
     
     private let repo: WeatherRepository
     
@@ -48,6 +49,7 @@ final class WeatherViewModel: ObservableObject {
     }
     
     func selectCity(_ city: CitySuggestion) async {
+        selectedCity = city
         errorMessage = nil
         isLoading = true
         defer { isLoading = false }
